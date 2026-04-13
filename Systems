@@ -1,0 +1,8 @@
+{
+  "callback_url": "https://your-render-service.onrender.com/webhook",
+  "verify_token": "EAAT33iRgoi4BROLRu6haS7ESXV0kSfHLTZBSJM51ePymqRYAZBYw2XATCMQhU0MsGzNx4KGJY6POyyObEzhwavakk9vbvbxQumTMabAjHVvf0HIeGKfDuxdMyhOSrMutEcmhrMeqWZB7hZBuUbxI809MbfvPMGyiV4aZBGAzZAErGZBeHn2rREd82dni3aHZAB9ZCdvhGWHrbghbj47ZC7sR6xOzAH7fRRsNUui4WSXOdsyiwZBdCNk1TJdHfFLRyztChqKBUjccJNpBNO2DIApFVB9rdzB",
+  "webhook_path": "/webhook",
+  "app_id": "1398433371955758
+",
+  "app_secret": "c5d7e817491161d288bf30703d5e3187"
+}
